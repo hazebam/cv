@@ -3,7 +3,7 @@ layout: cv
 title: Hazel Goldson's CV
 ---
 # Hazel Goldson
-Environmental data scientist |AMIEnvSci| MSc(Res) in Polar and Alpine Change, University of Sheffield, Distinction
+Environmental data scientist | AMIEnvSci | MSc(Res) in Polar and Alpine Change, University of Sheffield, Distinction
 <div id="webaddress">
 <a href="mailto:haze.goldson@gmail.com">haze.goldson@gmail.com</a>
 </div>
